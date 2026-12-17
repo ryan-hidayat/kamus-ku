@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KamusKu</string>
+    <string name="app_subtitle">Bahasa Indonesia ↔ English</string>
+    <string name="offline_badge">Offline Ready</string>
+
+    <string name="search_placeholder">Search Indonesian or English word…</string>
+    <string name="cd_clear_search">Clear search</string>
+    <string name="cd_search_icon">Search</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_bookmarks">Saved bookmarks</string>
+    <string name="cd_theme_toggle">Switch theme mode</string>
+    <string name="cd_bookmark_add">Save to bookmarks</string>
+    <string name="cd_bookmark_remove">Remove from bookmarks</string>
+    <string name="cd_pronounce_word">Listen to pronunciation</string>
+    <string name="cd_pronounce_example">Listen to example sentence</string>
+    <string name="cd_clear_history">Clear search history</string>
+    <string name="cd_remove_history_item">Remove history item</string>
+
+    <string name="filter_all">Auto</string>
+    <string name="filter_id_en">ID → EN</string>
+    <string name="filter_en_id">EN → ID</string>
+    <string name="lang_id_tag">ID</string>
+    <string name="lang_en_tag">EN</string>
+    <string name="lang_indonesian">Bahasa Indonesia</string>
+    <string name="lang_english">English</string>
+
+    <string name="recent_searches_title">Recent Searches</string>
+    <string name="clear_all">Clear</string>
+    <string name="empty_history_title">Search any word offline</string>
+    <string name="empty_history_subtitle">Type in Bahasa Indonesia or English to view meanings, verb tenses, grammatical examples, and spelling.</string>
+    <string name="search_results_count">%1$d results</string>
+    <string name="no_results_title">No matching words found</string>
+    <string name="no_results_subtitle">Try another spelling or switch between ID → EN and EN → ID.</string>
+
+    <string name="section_spelling">How to Spell &amp; Pronounce</string>
+    <string name="label_ipa">Phonetic (IPA)</string>
+    <string name="label_syllables">Syllables</string>
+    <string name="label_letter_spelling">Letter Spelling</string>
+    <string name="action_listen">Listen</string>
+    <string name="action_speaking">Speaking…</string>
+    <string name="action_listen_translation">Hear %1$s</string>
+
+    <string name="section_explanation">Explanation</string>
+    <string name="section_synonyms">Synonyms</string>
+    <string name="label_synonyms">Synonyms: %1$s</string>
+    <string name="section_tenses">Tenses &amp; Word Forms</string>
+    <string name="section_examples">Grammatical Examples</string>
+    <string name="tts_unavailable">Offline voice data for this language is unavailable on this device.</string>
+
+    <string name="bookmarks_title">Bookmarks</string>
+    <string name="bookmarks_empty_title">No saved words yet</string>
+    <string name="bookmarks_empty_subtitle">Tap the bookmark icon on any dictionary entry to keep it here for quick offline review.</string>
+    <string name="theme_system">System theme</string>
+    <string name="theme_light">Light theme</string>
+    <string name="theme_dark">Dark theme</string>
+    <string name="entry_not_found">Entry not found.</string>
+</resources>

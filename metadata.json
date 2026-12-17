@@ -1,0 +1,6 @@
+{
+  "name": "KamusKu",
+  "description": "Offline bidirectional Bahasa Indonesia and English dictionary with explanations, tenses, grammatical examples, phonetic spelling, and audio pronunciation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
